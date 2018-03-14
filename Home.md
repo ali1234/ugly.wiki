@@ -1,3 +1,3 @@
 Welcome to the ugly wiki!
 
-[Supported Boards](boards)
+[Supported Boards](Boards)
